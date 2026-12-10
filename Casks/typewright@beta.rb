@@ -1,8 +1,8 @@
 cask "typewright@beta" do
-  version "0.1.0-rc.6"
-  sha256 "5fb98235151d9b74c4b3839a70c3a3eb15347e8869bceebe602dd9c4e7872ba0"
+  version "0.1.0-alpha.10"
+  sha256 "90c4639744b866527a28597701bd42e30360364261928144b5b428bb5b4be42c"
 
-  url "https://github.com/BierDav/typewright/releases/download/v#{version}/Typewright-#{version}.zip"
+  url "https://github.com/BierDav/typewright/releases/download/v#{version}/Typewright-#{version}-macos.dmg"
   name "Typewright"
   desc "Native Typst editor with live preview"
   homepage "https://github.com/BierDav/typewright"
