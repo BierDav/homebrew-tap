@@ -1,6 +1,6 @@
 cask "typewright@beta" do
-  version "0.1.0-alpha.10"
-  sha256 "90c4639744b866527a28597701bd42e30360364261928144b5b428bb5b4be42c"
+  version "0.1.0-alpha.11"
+  sha256 "9666dc32ae36717e27746ed8798546ac2438fb73973dc609481229ed6b8b069d"
 
   url "https://github.com/BierDav/typewright/releases/download/v#{version}/Typewright-#{version}-macos.dmg"
   name "Typewright"
